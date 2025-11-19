@@ -1,0 +1,26 @@
+[project]
+name = "eye-state-detection"
+version = "0.1.0"
+description = "My first CNN model. This will detect the eye state closed or open."
+readme = "README.md"
+authors = [
+    { name = "POTI", email = "potistudio@proton.me" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "jupyter>=1.1.1",
+    "onnx>=1.19.1",
+    "onnx-graphsurgeon>=0.5.8",
+    "onnx2tf>=1.17.5",
+    "onnxscript>=0.5.6",
+    "tensorflow>=2.20.0",
+    "tf-keras>=2.20.1",
+    "torch>=2.9.0",
+    "torchvision>=0.24.0",
+    "tqdm>=4.67.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.8,<0.10.0"]
+build-backend = "uv_build"
